@@ -69,28 +69,28 @@ svg {
 </defs>
 <rect x="10" y="10" id="background"/>
 <text x="42" y="65" class="title">Languages Used (By File Size)</text>
-<path d="M 290.0 430.0 L 290.00 215.00 A 215 215 0 0 1 315.67 643.46 Z" fill="#e34c26" stroke="white" stroke-width="1.5"/>
+<path d="M 290.0 430.0 L 290.00 215.00 A 215 215 0 0 1 315.74 643.45 Z" fill="#e34c26" stroke="white" stroke-width="1.5"/>
 <text x="429.5" y="421.6" class="slice-label">48.1%</text>
-<path d="M 290.0 430.0 L 315.67 643.46 A 215 215 0 0 1 105.96 541.14 Z" fill="#f1e05a" stroke="white" stroke-width="1.5"/>
-<text x="228.7" y="555.6" class="slice-label">18.3%</text>
-<path d="M 290.0 430.0 L 105.96 541.14 A 215 215 0 0 1 77.00 400.76 Z" fill="#DA5B0B" stroke="white" stroke-width="1.5"/>
-<text x="153.1" y="458.2" class="slice-label">10.8%</text>
-<path d="M 290.0 430.0 L 77.00 400.76 A 215 215 0 0 1 118.19 300.75 Z" fill="#3572A5" stroke="white" stroke-width="1.5"/>
+<path d="M 290.0 430.0 L 315.74 643.45 A 215 215 0 0 1 106.00 541.22 Z" fill="#f1e05a" stroke="white" stroke-width="1.5"/>
+<text x="228.8" y="555.6" class="slice-label">18.3%</text>
+<path d="M 290.0 430.0 L 106.00 541.22 A 215 215 0 0 1 76.98 400.87 Z" fill="#DA5B0B" stroke="white" stroke-width="1.5"/>
+<text x="153.1" y="458.3" class="slice-label">10.8%</text>
+<path d="M 290.0 430.0 L 76.98 400.87 A 215 215 0 0 1 118.12 300.84 Z" fill="#3572A5" stroke="white" stroke-width="1.5"/>
 <text x="160.8" y="376.8" class="slice-label">8.1%</text>
-<path d="M 290.0 430.0 L 118.19 300.75 A 215 215 0 0 1 162.09 257.19 Z" fill="#663399" stroke="white" stroke-width="1.5"/>
-<path d="M 290.0 430.0 L 162.09 257.19 A 215 215 0 0 1 187.34 241.09 Z" fill="#F05138" stroke="white" stroke-width="1.5"/>
-<path d="M 290.0 430.0 L 187.34 241.09 A 215 215 0 0 1 210.02 230.43 Z" fill="#555555" stroke="white" stroke-width="1.5"/>
-<path d="M 290.0 430.0 L 210.02 230.43 A 215 215 0 0 1 233.25 222.63 Z" fill="#083fa1" stroke="white" stroke-width="1.5"/>
-<path d="M 290.0 430.0 L 233.25 222.63 A 215 215 0 0 1 252.18 218.35 Z" fill="#6E4C13" stroke="white" stroke-width="1.5"/>
-<path d="M 290.0 430.0 L 252.18 218.35 A 215 215 0 0 1 260.77 217.00 Z" fill="#b07219" stroke="white" stroke-width="1.5"/>
-<path d="M 290.0 430.0 L 260.77 217.00 A 215 215 0 0 1 268.34 216.09 Z" fill="#ff9900" stroke="white" stroke-width="1.5"/>
-<path d="M 290.0 430.0 L 268.34 216.09 A 215 215 0 0 1 273.08 215.67 Z" fill="#cb171e" stroke="white" stroke-width="1.5"/>
-<path d="M 290.0 430.0 L 273.08 215.67 A 215 215 0 0 1 290.00 215.00 Z" fill="#888888" stroke="white" stroke-width="1.5"/>
+<path d="M 290.0 430.0 L 118.12 300.84 A 215 215 0 0 1 161.99 257.26 Z" fill="#663399" stroke="white" stroke-width="1.5"/>
+<path d="M 290.0 430.0 L 161.99 257.26 A 215 215 0 0 1 187.23 241.15 Z" fill="#F05138" stroke="white" stroke-width="1.5"/>
+<path d="M 290.0 430.0 L 187.23 241.15 A 215 215 0 0 1 210.00 230.44 Z" fill="#555555" stroke="white" stroke-width="1.5"/>
+<path d="M 290.0 430.0 L 210.00 230.44 A 215 215 0 0 1 233.23 222.63 Z" fill="#083fa1" stroke="white" stroke-width="1.5"/>
+<path d="M 290.0 430.0 L 233.23 222.63 A 215 215 0 0 1 252.16 218.36 Z" fill="#6E4C13" stroke="white" stroke-width="1.5"/>
+<path d="M 290.0 430.0 L 252.16 218.36 A 215 215 0 0 1 260.74 217.00 Z" fill="#b07219" stroke="white" stroke-width="1.5"/>
+<path d="M 290.0 430.0 L 260.74 217.00 A 215 215 0 0 1 268.34 216.09 Z" fill="#ff9900" stroke="white" stroke-width="1.5"/>
+<path d="M 290.0 430.0 L 268.34 216.09 A 215 215 0 0 1 273.07 215.67 Z" fill="#cb171e" stroke="white" stroke-width="1.5"/>
+<path d="M 290.0 430.0 L 273.07 215.67 A 215 215 0 0 1 290.00 215.00 Z" fill="#888888" stroke="white" stroke-width="1.5"/>
 
 <g class="legend-item" style="animation-delay: 0ms;">
 <rect x="565" y="95" width="22" height="22" rx="3" fill="#e34c26"/>
 <text x="597" y="109" class="lang-name">HTML</text>
-<text x="597" y="130" class="lang-pct">48.10%</text>
+<text x="597" y="130" class="lang-pct">48.09%</text>
 </g>
 <g class="legend-item" style="animation-delay: 100ms;">
 <rect x="565" y="143" width="22" height="22" rx="3" fill="#f1e05a"/>
@@ -140,7 +140,7 @@ svg {
 <g class="legend-item" style="animation-delay: 1000ms;">
 <rect x="565" y="575" width="22" height="22" rx="3" fill="#ff9900"/>
 <text x="597" y="589" class="lang-name">SVG</text>
-<text x="597" y="610" class="lang-pct">0.56%</text>
+<text x="597" y="610" class="lang-pct">0.57%</text>
 </g>
 <g class="legend-item" style="animation-delay: 1100ms;">
 <rect x="565" y="623" width="22" height="22" rx="3" fill="#cb171e"/>
@@ -153,19 +153,19 @@ svg {
 <text x="597" y="706" class="lang-pct">1.25%</text>
 </g>
 <g class="legend-item" style="animation-delay: 1320ms;">
-<path d="M 886.0 682.0 L 886.00 640.00 A 42 42 0 0 1 926.09 669.49 Z" fill="#3178c6" stroke="white" stroke-width="1.1"><title>TypeScript: 0.25% of total (20.2% of Other 1.25%)</title></path>
-<path d="M 886.0 682.0 L 926.09 669.49 A 42 42 0 0 1 913.43 713.81 Z" fill="#adb2cb" stroke="white" stroke-width="1.1"><title>VHDL: 0.23% of total (18.5% of Other 1.25%)</title></path>
-<path d="M 886.0 682.0 L 913.43 713.81 A 42 42 0 0 1 875.21 722.59 Z" fill="#292929" stroke="white" stroke-width="1.1"><title>JSON: 0.19% of total (15.5% of Other 1.25%)</title></path>
-<path d="M 886.0 682.0 L 875.21 722.59 A 42 42 0 0 1 847.97 699.82 Z" fill="#4F5D95" stroke="white" stroke-width="1.1"><title>PHP: 0.17% of total (13.9% of Other 1.25%)</title></path>
-<path d="M 886.0 682.0 L 847.97 699.82 A 42 42 0 0 1 844.06 679.79 Z" fill="#89e051" stroke="white" stroke-width="1.1"><title>Shell: 0.10% of total (7.8% of Other 1.25%)</title></path>
-<path d="M 886.0 682.0 L 844.06 679.79 A 42 42 0 0 1 849.00 662.13 Z" fill="#3D6117" stroke="white" stroke-width="1.1"><title>TeX: 0.09% of total (7.0% of Other 1.25%)</title></path>
-<path d="M 886.0 682.0 L 849.00 662.13 A 42 42 0 0 1 857.98 650.71 Z" fill="#888888" stroke="white" stroke-width="1.1"><title>Ninja: 0.07% of total (5.5% of Other 1.25%)</title></path>
-<path d="M 886.0 682.0 L 857.98 650.71 A 42 42 0 0 1 868.28 643.92 Z" fill="#04133b" stroke="white" stroke-width="1.1"><title>WebAssembly: 0.06% of total (4.7% of Other 1.25%)</title></path>
-<path d="M 886.0 682.0 L 868.28 643.92 A 42 42 0 0 1 875.62 641.30 Z" fill="#DA3434" stroke="white" stroke-width="1.1"><title>CMake: 0.04% of total (3.0% of Other 1.25%)</title></path>
-<path d="M 886.0 682.0 L 875.62 641.30 A 42 42 0 0 1 878.07 640.76 Z" fill="#8f14e9" stroke="white" stroke-width="1.1"><title>Metal: 0.01% of total (1.0% of Other 1.25%)</title></path>
-<path d="M 886.0 682.0 L 878.07 640.76 A 42 42 0 0 1 880.28 640.39 Z" fill="#945db7" stroke="white" stroke-width="1.1"><title>Visual Basic .NET: 0.01% of total (0.8% of Other 1.25%)</title></path>
-<path d="M 886.0 682.0 L 880.28 640.39 A 42 42 0 0 1 882.16 640.18 Z" fill="#7355dd" stroke="white" stroke-width="1.1"><title>C#: 0.01% of total (0.7% of Other 1.25%)</title></path>
-<path d="M 886.0 682.0 L 882.16 640.18 A 42 42 0 0 1 883.89 640.05 Z" fill="#9c4221" stroke="white" stroke-width="1.1"><title>TOML: 0.01% of total (0.7% of Other 1.25%)</title></path>
+<path d="M 886.0 682.0 L 886.00 640.00 A 42 42 0 0 1 926.09 669.46 Z" fill="#3178c6" stroke="white" stroke-width="1.1"><title>TypeScript: 0.25% of total (20.2% of Other 1.25%)</title></path>
+<path d="M 886.0 682.0 L 926.09 669.46 A 42 42 0 0 1 913.47 713.77 Z" fill="#adb2cb" stroke="white" stroke-width="1.1"><title>VHDL: 0.23% of total (18.5% of Other 1.25%)</title></path>
+<path d="M 886.0 682.0 L 913.47 713.77 A 42 42 0 0 1 875.29 722.61 Z" fill="#292929" stroke="white" stroke-width="1.1"><title>JSON: 0.19% of total (15.5% of Other 1.25%)</title></path>
+<path d="M 886.0 682.0 L 875.29 722.61 A 42 42 0 0 1 848.01 699.91 Z" fill="#4F5D95" stroke="white" stroke-width="1.1"><title>PHP: 0.17% of total (13.9% of Other 1.25%)</title></path>
+<path d="M 886.0 682.0 L 848.01 699.91 A 42 42 0 0 1 844.05 679.90 Z" fill="#89e051" stroke="white" stroke-width="1.1"><title>Shell: 0.10% of total (7.8% of Other 1.25%)</title></path>
+<path d="M 886.0 682.0 L 844.05 679.90 A 42 42 0 0 1 848.94 662.24 Z" fill="#3D6117" stroke="white" stroke-width="1.1"><title>TeX: 0.09% of total (7.0% of Other 1.25%)</title></path>
+<path d="M 886.0 682.0 L 848.94 662.24 A 42 42 0 0 1 857.88 650.80 Z" fill="#888888" stroke="white" stroke-width="1.1"><title>Ninja: 0.07% of total (5.5% of Other 1.25%)</title></path>
+<path d="M 886.0 682.0 L 857.88 650.80 A 42 42 0 0 1 868.15 643.98 Z" fill="#04133b" stroke="white" stroke-width="1.1"><title>WebAssembly: 0.06% of total (4.7% of Other 1.25%)</title></path>
+<path d="M 886.0 682.0 L 868.15 643.98 A 42 42 0 0 1 875.63 641.30 Z" fill="#DA3434" stroke="white" stroke-width="1.1"><title>CMake: 0.04% of total (3.0% of Other 1.25%)</title></path>
+<path d="M 886.0 682.0 L 875.63 641.30 A 42 42 0 0 1 878.08 640.75 Z" fill="#8f14e9" stroke="white" stroke-width="1.1"><title>Metal: 0.01% of total (0.9% of Other 1.25%)</title></path>
+<path d="M 886.0 682.0 L 878.08 640.75 A 42 42 0 0 1 880.28 640.39 Z" fill="#945db7" stroke="white" stroke-width="1.1"><title>Visual Basic .NET: 0.01% of total (0.8% of Other 1.25%)</title></path>
+<path d="M 886.0 682.0 L 880.28 640.39 A 42 42 0 0 1 882.17 640.18 Z" fill="#7355dd" stroke="white" stroke-width="1.1"><title>C#: 0.01% of total (0.7% of Other 1.25%)</title></path>
+<path d="M 886.0 682.0 L 882.17 640.18 A 42 42 0 0 1 883.89 640.05 Z" fill="#9c4221" stroke="white" stroke-width="1.1"><title>TOML: 0.01% of total (0.7% of Other 1.25%)</title></path>
 <path d="M 886.0 682.0 L 883.89 640.05 A 42 42 0 0 1 884.95 640.01 Z" fill="#427819" stroke="white" stroke-width="1.1"><title>Makefile: 0.01% of total (0.4% of Other 1.25%)</title></path>
 <path d="M 886.0 682.0 L 884.95 640.01 A 42 42 0 0 1 885.57 640.00 Z" fill="#b845fc" stroke="white" stroke-width="1.1"><title>F#: 0.00% of total (0.2% of Other 1.25%)</title></path>
 <path d="M 886.0 682.0 L 885.57 640.00 A 42 42 0 0 1 885.95 640.00 Z" fill="#C1F12E" stroke="white" stroke-width="1.1"><title>Batchfile: 0.00% of total (0.1% of Other 1.25%)</title></path>
