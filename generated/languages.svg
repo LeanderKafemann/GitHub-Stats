@@ -69,21 +69,21 @@ svg {
 </defs>
 <rect x="10" y="10" id="background"/>
 <text x="42" y="65" class="title">Languages Used (By File Size)</text>
-<path d="M 290.0 430.0 L 290.00 215.00 A 215 215 0 0 1 321.71 642.65 Z" fill="#e34c26" stroke="white" stroke-width="1.5"/>
-<text x="429.4" y="419.7" class="slice-label">47.6%</text>
-<path d="M 290.0 430.0 L 321.71 642.65 A 215 215 0 0 1 110.44 548.25 Z" fill="#f1e05a" stroke="white" stroke-width="1.5"/>
+<path d="M 290.0 430.0 L 290.00 215.00 A 215 215 0 0 1 321.76 642.64 Z" fill="#e34c26" stroke="white" stroke-width="1.5"/>
+<text x="429.4" y="419.6" class="slice-label">47.6%</text>
+<path d="M 290.0 430.0 L 321.76 642.64 A 215 215 0 0 1 110.48 548.32 Z" fill="#f1e05a" stroke="white" stroke-width="1.5"/>
 <text x="233.0" y="557.6" class="slice-label">18.1%</text>
-<path d="M 290.0 430.0 L 110.44 548.25 A 215 215 0 0 1 75.89 410.47 Z" fill="#DA5B0B" stroke="white" stroke-width="1.5"/>
-<text x="154.4" y="464.0" class="slice-label">10.7%</text>
-<path d="M 290.0 430.0 L 75.89 410.47 A 215 215 0 0 1 116.41 303.14 Z" fill="#3572A5" stroke="white" stroke-width="1.5"/>
-<text x="159.3" y="380.6" class="slice-label">8.6%</text>
+<path d="M 290.0 430.0 L 110.48 548.32 A 215 215 0 0 1 75.88 410.56 Z" fill="#DA5B0B" stroke="white" stroke-width="1.5"/>
+<text x="154.5" y="464.0" class="slice-label">10.7%</text>
+<path d="M 290.0 430.0 L 75.88 410.56 A 215 215 0 0 1 116.41 303.14 Z" fill="#3572A5" stroke="white" stroke-width="1.5"/>
+<text x="159.2" y="380.7" class="slice-label">8.6%</text>
 <path d="M 290.0 430.0 L 116.41 303.14 A 215 215 0 0 1 159.24 259.33 Z" fill="#663399" stroke="white" stroke-width="1.5"/>
-<path d="M 290.0 430.0 L 159.24 259.33 A 215 215 0 0 1 183.98 242.96 Z" fill="#F05138" stroke="white" stroke-width="1.5"/>
-<path d="M 290.0 430.0 L 183.98 242.96 A 215 215 0 0 1 207.45 231.48 Z" fill="#555555" stroke="white" stroke-width="1.5"/>
-<path d="M 290.0 430.0 L 207.45 231.48 A 215 215 0 0 1 231.25 223.18 Z" fill="#083fa1" stroke="white" stroke-width="1.5"/>
-<path d="M 290.0 430.0 L 231.25 223.18 A 215 215 0 0 1 250.04 218.75 Z" fill="#6E4C13" stroke="white" stroke-width="1.5"/>
-<path d="M 290.0 430.0 L 250.04 218.75 A 215 215 0 0 1 258.53 217.32 Z" fill="#b07219" stroke="white" stroke-width="1.5"/>
-<path d="M 290.0 430.0 L 258.53 217.32 A 215 215 0 0 1 266.30 216.31 Z" fill="#ff9900" stroke="white" stroke-width="1.5"/>
+<path d="M 290.0 430.0 L 159.24 259.33 A 215 215 0 0 1 183.97 242.96 Z" fill="#F05138" stroke="white" stroke-width="1.5"/>
+<path d="M 290.0 430.0 L 183.97 242.96 A 215 215 0 0 1 207.44 231.48 Z" fill="#555555" stroke="white" stroke-width="1.5"/>
+<path d="M 290.0 430.0 L 207.44 231.48 A 215 215 0 0 1 231.24 223.19 Z" fill="#083fa1" stroke="white" stroke-width="1.5"/>
+<path d="M 290.0 430.0 L 231.24 223.19 A 215 215 0 0 1 250.02 218.75 Z" fill="#6E4C13" stroke="white" stroke-width="1.5"/>
+<path d="M 290.0 430.0 L 250.02 218.75 A 215 215 0 0 1 258.51 217.32 Z" fill="#b07219" stroke="white" stroke-width="1.5"/>
+<path d="M 290.0 430.0 L 258.51 217.32 A 215 215 0 0 1 266.30 216.31 Z" fill="#ff9900" stroke="white" stroke-width="1.5"/>
 <path d="M 290.0 430.0 L 266.30 216.31 A 215 215 0 0 1 270.99 215.84 Z" fill="#cb171e" stroke="white" stroke-width="1.5"/>
 <path d="M 290.0 430.0 L 270.99 215.84 A 215 215 0 0 1 290.00 215.00 Z" fill="#888888" stroke="white" stroke-width="1.5"/>
 
