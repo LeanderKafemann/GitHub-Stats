@@ -161,7 +161,6 @@ class Queries(object):
             field: UPDATED_AT,
             direction: DESC
         }},
-        isFork: false,
         after: {"null" if owned_cursor is None else '"'+ owned_cursor +'"'}
     ) {{
       pageInfo {{
@@ -170,6 +169,7 @@ class Queries(object):
       }}
       nodes {{
         nameWithOwner
+        isFork
         stargazers {{
           totalCount
         }}
@@ -206,6 +206,7 @@ class Queries(object):
       }}
       nodes {{
         nameWithOwner
+        isFork
         stargazers {{
           totalCount
         }}
@@ -369,6 +370,7 @@ Languages:
         self._forks = 0
         self._languages = dict()
         self._repos = set()
+        processed_repos = set()
 
         exclude_langs_lower = {x.lower() for x in self._exclude_langs}
 
@@ -402,11 +404,13 @@ Languages:
                 if repo is None:
                     continue
                 name = repo.get("nameWithOwner")
-                if name in self._repos or name in self._exclude_repos:
+                if name in processed_repos or name in self._exclude_repos:
                     continue
-                self._repos.add(name)
-                self._stargazers += repo.get("stargazers").get("totalCount", 0)
-                self._forks += repo.get("forkCount", 0)
+                processed_repos.add(name)
+                if not repo.get("isFork", False):
+                    self._repos.add(name)
+                    self._stargazers += repo.get("stargazers").get("totalCount", 0)
+                    self._forks += repo.get("forkCount", 0)
 
                 for lang in repo.get("languages", {}).get("edges", []):
                     name = lang.get("node", {}).get("name", "Other")
